@@ -1,4 +1,4 @@
-const API_DOMAIN = "http://localhost:3000/";
+const API_DOMAIN = "https://api.jsonbin.io/v3/b/69e54d55aaba88219717dec6?meta=false";
 
 export const get = async (path) => {
   const response = await fetch(API_DOMAIN + path);
