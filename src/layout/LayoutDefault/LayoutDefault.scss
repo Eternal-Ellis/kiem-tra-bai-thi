@@ -1,0 +1,70 @@
+.layout-default {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; 
+}
+
+.layout-default__header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  background-color: #008000; 
+  color: white;
+  padding: 15px 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.layout-default__logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.layout-default__menu ul {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 25px; 
+}
+
+.layout-default__account {
+  display: flex;
+  gap: 15px;
+}
+
+.layout-default__header a {
+  color: white;
+  text-decoration: none; 
+  font-size: 1.1rem;
+  font-weight: 500;
+  display: inline-block; 
+  transition: all 0.3s ease; 
+  padding: 5px;
+}
+
+
+.layout-default__header a:hover {
+  color: #ffeb3b; 
+  transform: translateY(-3px); 
+}
+
+
+.layout-default__header a.active {
+  color: #ffeb3b;
+  font-weight: bold;
+}
+
+
+.layout-default__main {
+  flex: 1; 
+  background-color: #ffffff; 
+}
+
+
+.layout-default__footer {
+  background-color: #008000; 
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+}

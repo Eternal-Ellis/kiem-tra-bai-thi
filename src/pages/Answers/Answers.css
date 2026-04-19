@@ -1,0 +1,90 @@
+.answers {
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.answers h2 {
+  font-size: 26px;
+  color: #333;
+  margin-bottom: 25px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.answers h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50px;
+  height: 4px;
+  background-color: #008000;
+  border-radius: 2px;
+}
+
+.answers table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden; 
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.answers thead {
+  background-color: #008000;
+  color: #ffffff;
+}
+
+.answers th {
+  padding: 18px 20px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.answers tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+
+.answers tbody tr:last-child {
+  border-bottom: none;
+}
+
+.answers tbody tr:hover {
+  background-color: #f9fff9;
+}
+
+.answers td {
+  padding: 16px 20px;
+  color: #444;
+  font-size: 15px;
+}
+
+.answers .id-text {
+  font-weight: 700;
+  color: #008000;
+  font-family: monospace;
+}
+
+.answers td a {
+  display: inline-block;
+  padding: 8px 18px;
+  background-color: #008000;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.answers td a:hover {
+  background-color: #006400;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 128, 0, 0.25);
+}

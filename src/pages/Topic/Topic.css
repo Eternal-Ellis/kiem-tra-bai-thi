@@ -1,0 +1,84 @@
+/* Container bọc ngoài cùng */
+.topic {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.topic h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 30px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.topic h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 60px;
+  height: 4px;
+  background-color: #008000;
+  border-radius: 2px;
+}
+
+.topic table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.topic thead {
+  background-color: #008000;
+  color: #fff;
+}
+
+.topic th {
+  padding: 15px 20px;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.topic tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.3s;
+}
+
+.topic tbody tr:last-child {
+  border-bottom: none;
+}
+
+.topic tbody tr:hover {
+  background-color: #f9fff9;
+}
+
+.topic td {
+  padding: 15px 20px;
+  color: #555;
+  font-size: 16px;
+}
+
+.topic td a {
+  display: inline-block;
+  padding: 8px 20px;
+  background-color: #008000;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.topic td a:hover {
+  background-color: #006400;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 128, 0, 0.2);
+}
